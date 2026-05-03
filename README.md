@@ -50,9 +50,7 @@ Go to **http://localhost:5173** and log in with any demo account below.
 |---|---|---|---|
 | Dr. Ananya Sharma | ananya@university.edu | password123 | Faculty |
 | Prof. Rajesh Mehta | rajesh@university.edu | password123 | Faculty |
-| Dr. Priya Reddy | priya@university.edu | password123 | Faculty |
 | Ravi Kumar | ravi@university.edu | password123 | Student |
-| Sneha Patel | sneha@university.edu | password123 | Student |
  
 ---
  
